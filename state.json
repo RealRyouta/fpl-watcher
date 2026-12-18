@@ -10,7 +10,7 @@
     "31:123",
     "31:141"
   ],
-  "last_morning": "2026-12-17",
+  "last_morning": "2026-12-18",
   "last_price_check": "2026-12-17",
   "next_deadline": {
     "event": 16,
@@ -53,9 +53,9 @@
       "status": "a"
     },
     "346": {
-      "chance": 100,
-      "news": "",
-      "status": "a"
+      "chance": 75,
+      "news": "Knock - 75% chance of playing",
+      "status": "d"
     },
     "362": {
       "chance": 100,
