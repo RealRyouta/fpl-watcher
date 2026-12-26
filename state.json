@@ -12,7 +12,8 @@
     "469:159",
     "154:155"
   ],
-  "last_morning": "2026-12-25",
+  "last_deadline_event": 17,
+  "last_morning": "2026-12-26",
   "last_price_check": "2026-12-25",
   "next_deadline": {
     "event": 17,
