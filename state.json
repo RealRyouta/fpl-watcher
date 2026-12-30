@@ -12,10 +12,11 @@
     "469:159",
     "154:155",
     "366:166",
-    "31:163"
+    "31:163",
+    "249:174"
   ],
   "last_deadline_event": 18,
-  "last_morning": "2026-12-29",
+  "last_morning": "2026-12-30",
   "last_price_check": "2026-12-29",
   "next_deadline": {
     "event": 19,
@@ -82,11 +83,6 @@
       "news": "",
       "status": "a"
     },
-    "469": {
-      "chance": 100,
-      "news": "",
-      "status": "a"
-    },
     "480": {
       "chance": 100,
       "news": "",
@@ -94,6 +90,11 @@
     },
     "566": {
       "chance": null,
+      "news": "",
+      "status": "a"
+    },
+    "598": {
+      "chance": 100,
       "news": "",
       "status": "a"
     }
