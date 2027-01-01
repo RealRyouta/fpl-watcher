@@ -17,10 +17,10 @@
   ],
   "last_deadline_event": 18,
   "last_morning": "2027-01-01",
-  "last_price_check": "2026-12-31",
+  "last_price_check": "2027-01-01",
   "next_deadline": {
-    "event": 19,
-    "time": "2027-01-01T18:30:00Z"
+    "event": 20,
+    "time": "2027-01-05T18:00:00Z"
   },
   "players": {
     "1": {
